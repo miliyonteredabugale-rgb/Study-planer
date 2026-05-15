@@ -1,0 +1,51 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="planner-card">
+
+      <h1>Study Planner</h1>
+
+      <div class="input-section">
+
+        <input type="text" id="taskInput" placeholder="Enter your study task">
+
+        <input type="time" id="timeInput">
+
+        <button onclick="addTask()">Add</button>
+
+      </div>
+
+      <div class="progress-section">
+
+        <h3>Progress</h3>
+
+        <div class="progress-bar">
+          <div class="progress" id="progress"></div>
+        </div>
+
+        <p id="progressText">0% Completed</p>
+
+      </div>
+
+      <ul id="taskList"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

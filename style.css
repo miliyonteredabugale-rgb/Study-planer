@@ -1,0 +1,142 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.planner-card{
+  width:100%;
+  max-width:500px;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  border-radius:25px;
+  padding:30px;
+  color:white;
+  box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.planner-card h1{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:36px;
+}
+
+.input-section{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.input-section input{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+  font-size:16px;
+}
+
+.input-section button{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#38bdf8;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.input-section button:hover{
+  background:#0ea5e9;
+}
+
+.progress-section{
+  margin-top:25px;
+}
+
+.progress-bar{
+  width:100%;
+  height:18px;
+  background:rgba(255,255,255,0.2);
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+.progress{
+  width:0%;
+  height:100%;
+  background:#22c55e;
+  transition:0.4s;
+}
+
+#progressText{
+  margin-top:10px;
+  font-size:15px;
+}
+
+#taskList{
+  list-style:none;
+  margin-top:25px;
+}
+
+.task{
+  background:rgba(255,255,255,0.1);
+  padding:15px;
+  border-radius:15px;
+  margin-bottom:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.task-left{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.task.completed{
+  opacity:0.6;
+  text-decoration:line-through;
+}
+
+.task-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.complete-btn{
+  background:#22c55e;
+}
+
+.delete-btn{
+  background:#ef4444;
+}
+
+.task-buttons button{
+  border:none;
+  padding:10px 12px;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+}
